@@ -94,7 +94,59 @@ O software passou por testes funcionais, de integração, persistência, recuper
 
 A versão 1.1.0 foi homologada em dois computadores Windows, incluindo testes de preservação de dados e funcionamento independente do ambiente de desenvolvimento.
 
+
 ## Demonstração
+
+Capturas de tela da versão 1.1.0, executada em ambiente de testes.
+
+### 1. Painel inicial
+
+Visão geral do sistema, indicadores e atalhos para as principais funcionalidades.
+
+![Painel inicial](screenshots/01-tela-inicial.png)
+
+### 2. Gerenciamento de membros
+
+Cadastro, pesquisa, filtros e gerenciamento de participantes.
+
+![Membros](screenshots/02-membros.png)
+
+### 3. Gerenciamento de aptidões
+
+Organização das funções ministeriais e possibilidade de cadastrar novas aptidões.
+
+![Aptidões](screenshots/03-aptidoes.png)
+
+### 4. Importação de membros via Excel
+
+Acesso ao recurso de importação de membros por arquivos XLS e XLSX.
+
+![Importação Excel](screenshots/04-importacao-membros-excel.png)
+
+### 5. Geração automática de escalas
+
+Interface de planejamento mensal, configuração e edição de escalas.
+
+![Geração de escalas](screenshots/05-geracao-escala.png)
+
+### 6. Editor de anúncios mensais
+
+Editor com seleção de fontes, tamanhos, alinhamento, negrito, itálico, sublinhado e organização em colunas.
+
+![Editor de anúncios](screenshots/06-editor-anuncios.png)
+
+### 7. Exportação de documentos
+
+Seleção dos formatos PDF e Excel, com modelos tradicional e moderno em A4 paisagem.
+
+![Exportação](screenshots/07-exportacao-pdf-excel.png)
+
+### 8. Configurações
+
+Personalização institucional e configuração da programação semanal.
+
+![Configurações](screenshots/08-configuracoes.png)
+
 
 As capturas de tela demonstrativas serão adicionadas nesta seção, utilizando exclusivamente dados fictícios.
 
