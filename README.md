@@ -171,7 +171,7 @@ Personalização institucional e configuração da programação semanal.
 ![Configurações](screenshots/08-configuracoes.png)
 
 
-As capturas de tela demonstrativas serão adicionadas nesta seção, utilizando exclusivamente dados fictícios.
+
 
 ## Status do projeto
 
