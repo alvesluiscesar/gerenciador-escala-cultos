@@ -1,197 +1,195 @@
 
-# Gerenciador de Escala de Cultos
+# Church Service Schedule Manager
 
-![Versão](https://img.shields.io/badge/Versão-1.1.0-success)
+**Languages:** 🇺🇸 English | [🇧🇷 Português](README.pt-BR.md)
+
+![Version](https://img.shields.io/badge/Version-1.1.0-success)
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
-![Plataforma](https://img.shields.io/badge/Plataforma-Windows-blue)
-![Status](https://img.shields.io/badge/Status-Homologado-success)
-![Software](https://img.shields.io/badge/Software-Proprietário-orange)
+![Platform](https://img.shields.io/badge/Platform-Windows-blue)
+![Status](https://img.shields.io/badge/Status-Validated-success)
+![Software](https://img.shields.io/badge/Software-Proprietary-orange)
 
-## Sobre o projeto
+## About the Project
 
-Aplicação desktop desenvolvida para automatizar o gerenciamento e a elaboração de escalas mensais de cultos em instituições religiosas.
+A desktop application designed to automate the management and creation of monthly church service schedules for religious organizations.
 
-O projeto surgiu de uma necessidade real: reduzir o tempo dedicado à elaboração manual de escalas, evitar conflitos de funções e melhorar a organização das atividades da igreja.
+The project originated from a real-world need: reducing the time spent manually creating schedules, preventing role assignment conflicts, and improving the organization of church activities.
 
-A aplicação foi desenvolvida em Python, com interface gráfica, banco de dados local e instalador independente.
+The application was developed in Python, featuring a graphical user interface, a local database, and a standalone installer.
 
-## Principais funcionalidades
+## Key Features
 
-- Cadastro e gerenciamento de membros.
-- Importação de membros por arquivos Excel (.xls e .xlsx).
-- Cadastro e gerenciamento de aptidões personalizadas.
-- Geração automática de escalas mensais.
-- Distribuição otimizada de participantes.
-- Prevenção de duplicidade de funções no mesmo culto.
-- Formação de duplas conforme os critérios definidos.
-- Edição manual das escalas geradas.
-- Gerenciamento de escalas anteriores.
-- Cadastro mensal de anúncios.
-- Editor de texto com formatação personalizada.
-- Exportação em PDF e Excel.
-- Modelos de exportação tradicional e moderno.
-- Personalização da identidade visual da instituição.
-- Backup e restauração de dados.
-- Exclusão segura de membros.
-- Controle de instância única da aplicação.
+- Church member registration and management.
+- Member import from Excel files (.xls and .xlsx).
+- Custom role and skill management.
+- Automatic generation of monthly schedules.
+- Optimized participant allocation.
+- Prevention of duplicate role assignments within the same service.
+- Pair formation based on predefined criteria.
+- Manual editing of generated schedules.
+- Management of historical schedules.
+- Monthly announcement management.
+- Rich text editor with customizable formatting.
+- PDF and Excel export.
+- Traditional and modern export templates.
+- Customization of institutional visual identity.
+- Data backup and restoration.
+- Safe member deletion.
+- Single-instance application control.
 
-## Tecnologias utilizadas
+## Technologies Used
 
-| Tecnologia | Finalidade |
+| Technology | Purpose |
 |---|---|
-| Python 3.12 | Desenvolvimento da aplicação |
-| CustomTkinter | Interface gráfica |
-| SQLite | Banco de dados relacional |
-| OpenPyXL | Manipulação de arquivos XLSX |
-| xlrd | Leitura de arquivos XLS |
-| ReportLab | Geração de documentos PDF |
-| Pillow | Manipulação de imagens |
-| PyInstaller | Empacotamento da aplicação |
-| Inno Setup | Criação do instalador |
-| PowerShell | Automação de tarefas de desenvolvimento |
+| Python 3.12 | Application development |
+| CustomTkinter | Graphical user interface |
+| SQLite | Relational database |
+| OpenPyXL | XLSX file processing |
+| xlrd | Legacy XLS file reading |
+| ReportLab | PDF document generation |
+| Pillow | Image processing |
+| PyInstaller | Application packaging |
+| Inno Setup | Windows installer creation |
+| PowerShell | Development task automation |
 
-## Arquitetura do sistema
+## System Architecture
 
-O projeto utiliza uma arquitetura modular, com separação de responsabilidades entre:
+The project follows a modular architecture with separation of concerns across the following components:
 
-- Interface gráfica.
-- Regras de negócio.
-- Persistência de dados.
-- Algoritmos de geração de escalas.
-- Importação de dados.
-- Exportação de documentos.
-- Segurança e recuperação de dados.
-- 
-### Diagrama da arquitetura
+- Graphical user interface.
+- Business logic.
+- Data persistence.
+- Scheduling algorithms.
+- Data import.
+- Document export.
+- Data security and recovery.
 
-O diagrama abaixo apresenta uma visão conceitual dos principais componentes do sistema e do fluxo de informações entre seus módulos.
+### Architecture Diagram
 
-![Arquitetura do sistema](arquitetura.svg)
+The following diagram provides a conceptual overview of the main system components and the flow of information between modules.
 
+![System Architecture](arquitetura.svg)
 
-## Desafios técnicos solucionados
+## Technical Challenges Addressed
 
-- Otimização da distribuição de membros com múltiplas aptidões.
-- Prevenção de conflitos durante a geração de escalas.
-- Preservação do histórico após exclusão de membros.
-- Migração e versionamento do banco de dados.
-- Integridade referencial.
-- Validação de entradas.
-- Prevenção de cadastros duplicados.
-- Importação de arquivos Excel legados.
-- Formatação de documentos em uma única página A4.
-- Atualização do software sem perda de dados.
-- Distribuição independente do ambiente de desenvolvimento.
+- Optimizing the allocation of members with multiple skills.
+- Preventing conflicts during schedule generation.
+- Preserving historical records after member deletion.
+- Database migration and versioning.
+- Referential integrity.
+- Input validation.
+- Duplicate record prevention.
+- Importing legacy Excel files.
+- Formatting documents to fit on a single A4 page.
+- Updating the software without data loss.
+- Distributing the application independently of the development environment.
 
-## Segurança e confiabilidade
+## Security and Reliability
 
-A aplicação possui mecanismos de proteção e recuperação de dados, incluindo:
+The application incorporates data protection and recovery mechanisms, including:
 
-- Backups preventivos.
-- Validação de integridade do banco de dados.
-- Confirmação de operações destrutivas.
-- Controle de integridade referencial.
-- Transações no banco de dados.
-- Separação entre arquivos do aplicativo e dados do usuário.
-- Prevenção de execução simultânea de múltiplas instâncias.
+- Preventive backups.
+- Database integrity validation.
+- Confirmation of destructive operations.
+- Referential integrity enforcement.
+- Database transactions.
+- Separation of application files and user data.
+- Prevention of multiple simultaneous application instances.
 
-## Testes e homologação
+## Testing and Validation
 
-O software passou por testes funcionais, de integração, persistência, recuperação de dados, instalação e atualização.
+The software underwent functional, integration, data persistence, data recovery, installation, and update testing.
 
-A versão 1.1.0 foi homologada em dois computadores Windows, incluindo testes de preservação de dados e funcionamento independente do ambiente de desenvolvimento.
+Version 1.1.0 was validated on two Windows computers, including tests for data preservation and independent operation outside the development environment.
 
+## Demonstration
 
-## Demonstração
+Screenshots of version 1.1.0 running in a test environment.
 
-Capturas de tela da versão 1.1.0, executada em ambiente de testes.
+### 1. Dashboard
 
-### 1. Painel inicial
+System overview, key indicators, and shortcuts to the main features.
 
-Visão geral do sistema, indicadores e atalhos para as principais funcionalidades.
+![Dashboard](screenshots/01-tela-inicial.png)
 
-![Painel inicial](screenshots/01-tela-inicial.png)
+### 2. Member Management
 
-### 2. Gerenciamento de membros
+Member registration, search, filtering, and participant management.
 
-Cadastro, pesquisa, filtros e gerenciamento de participantes.
+![Member Management](screenshots/02-membros.png)
 
-![Membros](screenshots/02-membros.png)
+### 3. Role and Skill Management
 
-### 3. Gerenciamento de aptidões
+Organization of ministry roles and creation of custom skills.
 
-Organização das funções ministeriais e possibilidade de cadastrar novas aptidões.
+![Role and Skill Management](screenshots/03-aptidoes.png)
 
-![Aptidões](screenshots/03-aptidoes.png)
+### 4. Member Import from Excel
 
-### 4. Importação de membros via Excel
+Member import functionality supporting XLS and XLSX files.
 
-Acesso ao recurso de importação de membros por arquivos XLS e XLSX.
+![Excel Import](screenshots/04-importacao-membros-excel.png)
 
-![Importação Excel](screenshots/04-importacao-membros-excel.png)
+### 5. Automatic Schedule Generation
 
-### 5. Geração automática de escalas
+Monthly planning, schedule configuration, and editing interface.
 
-Interface de planejamento mensal, configuração e edição de escalas.
+![Schedule Generation](screenshots/05-geracao-escala.png)
 
-![Geração de escalas](screenshots/05-geracao-escala.png)
+### 6. Monthly Announcement Editor
 
-### 6. Editor de anúncios mensais
+Rich text editor featuring font selection, font sizes, alignment, bold, italic, underline, and column-based layouts.
 
-Editor com seleção de fontes, tamanhos, alinhamento, negrito, itálico, sublinhado e organização em colunas.
+![Announcement Editor](screenshots/06-editor-anuncios.png)
 
-![Editor de anúncios](screenshots/06-editor-anuncios.png)
+### 7. Document Export
 
-### 7. Exportação de documentos
+PDF and Excel export options, featuring traditional and modern templates in A4 landscape format.
 
-Seleção dos formatos PDF e Excel, com modelos tradicional e moderno em A4 paisagem.
+![Document Export](screenshots/07-exportacao-pdf-excel.png)
 
-![Exportação](screenshots/07-exportacao-pdf-excel.png)
+### 8. Settings
 
-### 8. Configurações
+Institutional customization and weekly service schedule configuration.
 
-Personalização institucional e configuração da programação semanal.
+![Settings](screenshots/08-configuracoes.png)
 
-![Configurações](screenshots/08-configuracoes.png)
+## Project Status
 
+- Current version: 1.1.0
+- Platform: Windows
+- Development: Completed
+- Validation: Completed
+- Release: December 2026
 
+## Technical Skills Applied
 
+- Software development.
+- Python programming.
+- Database modeling.
+- Software engineering.
+- Graphical user interface development.
+- Optimization algorithms.
+- Data security and integrity.
+- Software testing and quality assurance.
+- Application packaging and distribution.
 
-## Status do projeto
+## About This Repository
 
-- Versão atual: 1.1.0
-- Plataforma: Windows
-- Desenvolvimento: concluído
-- Homologação: concluída
-- Lançamento: dezembro de 2026
+This repository is intended exclusively for demonstration purposes and is part of my professional portfolio.
 
-## Competências aplicadas
+The source code, installer, executable files, and databases are not publicly available.
 
-- Desenvolvimento de software.
-- Programação em Python.
-- Modelagem de banco de dados.
-- Engenharia de software.
-- Desenvolvimento de interfaces gráficas.
-- Algoritmos de otimização.
-- Segurança e integridade de dados.
-- Testes e controle de qualidade.
-- Empacotamento e distribuição de aplicações.
-
-## Sobre este repositório
-
-Este repositório possui finalidade exclusivamente demonstrativa e integra meu portfólio profissional.
-
-O código-fonte, o instalador, os arquivos executáveis e os bancos de dados não são disponibilizados publicamente.
-
-## Autor
+## Author
 
 **Luís César da Silva Alves**
 
-Formado em Análise e Desenvolvimento de Sistemas.
+Degree in Systems Analysis and Development.
 
-## Direitos autorais
+Google Cybersecurity Professional Certificate.
+
+## Copyright
 
 Copyright © 2026 Luís César da Silva Alves.
 
-Todos os direitos reservados sobre o software.
-
+All rights reserved.
