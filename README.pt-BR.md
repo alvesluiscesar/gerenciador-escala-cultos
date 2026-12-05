@@ -1,5 +1,8 @@
-
 # Gerenciador de Escala de Cultos
+
+**Idiomas:** [🇺🇸 English](README.md) | 🇧🇷 Português
+
+
 
 ![Versão](https://img.shields.io/badge/Versão-1.1.0-success)
 ![Python](https://img.shields.io/badge/Python-3.12-blue)
@@ -188,6 +191,8 @@ O código-fonte, o instalador, os arquivos executáveis e os bancos de dados nã
 **Luís César da Silva Alves**
 
 Formado em Análise e Desenvolvimento de Sistemas.
+Certificação Profissional em Cybersecurity pelo Google.
+
 
 ## Direitos autorais
 
