@@ -68,7 +68,7 @@ The project follows a modular architecture with separation of concerns across th
 
 The following diagram provides a conceptual overview of the main system components and the flow of information between modules.
 
-![System Architecture](arquitetura.svg)
+![System Architecture](architecture.svg)
 
 ## Technical Challenges Addressed
 
