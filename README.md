@@ -66,23 +66,7 @@ O projeto utiliza uma arquitetura modular, com separação de responsabilidades 
 
 O diagrama abaixo apresenta uma visão conceitual dos principais componentes do sistema e do fluxo de informações entre seus módulos.
 
-```mermaid
-flowchart TD
-    A[Usuário] --> B[Interface gráfica - CustomTkinter]
-    B --> C[Regras de negócio - Python]
-    C --> D[Gerenciamento de membros e aptidões]
-    C --> E[Algoritmo de geração de escalas]
-    C --> F[Gerenciamento de anúncios]
-    D --> G[Persistência - SQLite]
-    E --> G
-    F --> G
-    H[Importação Excel] --> D
-    G --> I[Backup e restauração]
-    E --> J[Exportação de documentos]
-    F --> J
-    J --> K[PDF - ReportLab]
-    J --> L[Excel - OpenPyXL]
-```
+![Arquitetura do sistema](arquitetura.svg)
 
 
 ## Desafios técnicos solucionados
